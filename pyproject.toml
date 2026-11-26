@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "joomla-to-wordpress-migrator"
+version = "0.1.0"
+description = "Convert a Joomla site (SQL dump + images) into a WordPress import, media bundle, and redirect map."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Intense-Finance" }]
+keywords = ["joomla", "wordpress", "migration", "redirects"]
+classifiers = [
+  "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Environment :: Console",
+  "Topic :: Internet :: WWW/HTTP :: Site Management",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+]
+dependencies = [
+  "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+images = ["Pillow>=9.0"]
+dev = ["pytest>=7.0", "Pillow>=9.0"]
+
+[project.scripts]
+joomla2wp = "joomla2wp.cli:main"
+
+[project.urls]
+# Add the public repository URL here when the project is published.
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

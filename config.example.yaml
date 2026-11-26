@@ -1,0 +1,57 @@
+# Sample configuration for joomla-to-wordpress-migrator.
+# Copy this file and pass it as: joomla2wp convert --config your.yaml ...
+
+# Hostnames of the old Joomla site, without a scheme. Used to rewrite
+# image URLs and in-content article links that were stored as absolute URLs.
+old_hosts:
+  - www.example.com
+  - example.com
+
+# Leave empty to auto-detect the Joomla table prefix from the dump.
+table_prefix: null
+
+# WordPress permalink pattern. A prefix such as /blog/%postname%/ is supported.
+permalink_structure: "/%postname%/"
+
+# Leave these empty to follow WordPress defaults (with a permalink prefix,
+# category and tag archives live at {prefix}category/ and {prefix}tag/).
+category_base: ""
+tag_base: ""
+
+# Media is written to wp-content/uploads/<uploads_subdir>/...
+uploads_subdir: joomla
+
+posts_per_page: 20
+site_title: "Migrated Site"
+site_description: ""
+
+# Articles that have their own published Joomla menu item become WordPress pages.
+# You can also list article ids explicitly.
+article_menu_items_as_pages: true
+page_article_ids: []
+
+import_contacts: true
+import_rss_widgets: true
+import_menus: true
+# Empty = import every mappable site menu. Set e.g. [top] to import one menu type only.
+menu_types: []
+
+# Authors are created login-disabled. Source mailbox addresses and credential
+# hashes from the dump are not copied. A placeholder address is used instead.
+author_email_domain: invalid.invalid
+disable_author_login: true
+
+# Written into the Apache / nginx redirect rules.
+canonical_host: www.example.com
+https: true
+include_legacy_id_urls: true
+include_non_sef: true
+# If the permalink prefix would 404 (e.g. /blog/ when posts live at /blog/slug/),
+# redirect it to a category whose slug matches the prefix.
+redirect_permalink_front: true
+
+# Optional map of Joomla module positions to WordPress sidebar ids.
+# If omitted, the Joomla position name is used as the sidebar id.
+widget_areas: {}
+#  sidebar-a: sidebar
+#  aside-a: sidebar-home
