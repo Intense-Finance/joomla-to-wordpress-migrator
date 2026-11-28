@@ -6,6 +6,8 @@ License: [GNU General Public License v3](LICENSE) or later.
 
 This package does not ship any site content. You bring your own dump and images.
 
+Version 0.1.0. See [CHANGELOG.md](CHANGELOG.md) for what each version contains. Source and issues: https://github.com/Intense-Finance/joomla-to-wordpress-migrator
+
 ## What it produces
 
 Given a mysqldump / phpMyAdmin dump of a Joomla 3, 4, or 5 database (any table prefix) and the site's `images/` tree:
