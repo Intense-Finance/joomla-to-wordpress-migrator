@@ -4,7 +4,7 @@ All notable changes to joomla-to-wordpress-migrator are documented here. This pr
 
 ## [0.1.0] - 2026-11-26
 
-First public version. It has not been tagged or published as a GitHub release yet.
+First public version, released as v0.1.0.
 
 ### Added
 - `joomla2wp convert`: reads a Joomla 3, 4 or 5 SQL dump and its `images/` folder or zip, and writes a WordPress SQL import, a WXR 1.2 file, an uploads zip, optional feed widgets, and a module inventory.
