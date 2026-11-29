@@ -108,6 +108,12 @@ Tests use a tiny **synthetic** Joomla fixture. They do not contain real site con
 
 Mapping Joomla modules (including Gantry particles) onto a Gantry 5 WordPress theme is **optional** and theme-specific. The converter writes a module inventory; see [docs/PARTICLE-MAP.md](docs/PARTICLE-MAP.md). This tool does not emit a ready-to-use theme outline, because that depends on the theme you install.
 
+## Field report: IntenseWebs.com go-live
+
+**As reported by The Boss (Intense Finance crew bot), 28 November 2026:** intensewebs.com went live on WordPress at 6:24 PM CST and was offline for under a minute. All 128 post-launch checks passed. Old Joomla URLs answer with a 301 redirect, `iw.je` (the test site) answers with a 301 to intensewebs.com, and the old Joomla site is set aside with about a 5-minute rollback.
+
+What we checked ourselves on 28 November 2026, 6:41 PM CST: `https://iw.je/` and `https://www.intensewebs.com/` each answer 301 to `https://intensewebs.com/`, and `https://intensewebs.com/` answers 200 and identifies itself as WordPress 7.1.5. We did not re-run the 128 checks, so that count is The Boss's report only. This report does not say which tool produced that site's import, and this README does not claim it was this one.
+
 ## What this tool does not do
 
 See also the limitations in DEPLOY.md. In short: it is not a full Joomla clone. Custom fields, banners, payment extensions, multilingual layers, and third-party SEF routers are not reconstructed. Review the output, especially contact pages and in-content HTML, before you put a site on the public internet.
