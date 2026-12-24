@@ -5,7 +5,7 @@ All notable changes to joomla-to-wordpress-migrator are documented here. This pr
 ## [Unreleased]
 
 ### Changed
-- Documentation only. README: new "Field report" section (see below), clearly labelled as The Boss's report.
+- Documentation only. README: new "Field report" section (see below).
 
 ## [0.1.0] - 2026-11-28
 
